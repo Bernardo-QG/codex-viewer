@@ -43,7 +43,7 @@ Todos los cambios relevantes del proyecto. El formato sigue [Keep a Changelog](h
 
 ### Seguridad
 
-- La llave publicable (anon) ya no puede escribir: insertar, editar y borrar queda solo para usuarios autenticados. Migración `db/migrations/2026-11-24_quita_escritura_anon.sql`. Mientras el panel no tenga login, el contenido se edita desde Supabase.
+- Se regresa temporalmente la escritura con la llave publicable (anon) para que el panel pueda guardar mientras no tenga login. Revierte `2026-11-24_quita_escritura_anon.sql`. Migración `db/migrations/2026-12-03_regresa_escritura_anon.sql`.
 
 ## [1.0.0] - 2026-11-21
 
